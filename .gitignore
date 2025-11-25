@@ -1,0 +1,40 @@
+# Virtual environment (both styles)
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+*.env
+
+# Qdrant local DB
+.qdrant/
+qdrant/
+*.db
+*.qdrant
+qdrant_db/
+
+# Chroma DB
+chroma_db/
+
+# Models
+*.pkl
+*.bin
+
+# LangSmith cache
+.langsmith/
+
+# Streamlit cache
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
